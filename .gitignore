@@ -1,0 +1,30 @@
+# Private financial data
+saison_data.json
+**/saison_data.json
+saison_backups/
+**/saison_backups/
+*.bak
+*.backup
+*.bak.json
+.env
+.env.*
+!.env.example
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.log
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+# Local screenshots and temporary files
+screenshots_private/
+*.tmp
