@@ -94,15 +94,15 @@ Windows 10/11、Google Chrome、Flutter SDKとDart SDK（Flutter付属）。`flu
 
 ## スクリーンショット
 <p align="center">
-<img src="./screenshots/Dashboard_Screen_Capture01.png" alt="dashboard_sample" width="48%">
-
-<img src="./screenshots/Holding_Units_Settings_Screenshot.png" alt="holdings_sample" width="48%">
+  <img src="./screenshots/Dashboard_Screen_Capture01.png" alt="dashboard_sample" width="48%">
+  <img src="./screenshots/Holding_Units_Settings_Screenshot.png" alt="holdings_sample" width="48%">
 </p>
 
 <p align="center">
-<img src="./screenshots/Transaction_Registration_Screenshot.png" alt="transaction_sample"  width="48%" >
-<img src="./screenshots/cmd.png" alt="cmd_sample"  width="48%">
+  <img src="./screenshots/Transaction_Registration_Screenshot.png" alt="transaction_sample" width="48%">
+  <img src="./screenshots/cmd.png" alt="cmd_sample" width="48%">
 </p>
+
 ## トラブルシューティング
 - 起動しない: `flutter doctor`、`flutter pub get`、ポート競合、コンソールのエラーを確認。
 - データが表示されない: Dart APIが起動しているか、CSV更新が成功したか確認。
