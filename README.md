@@ -76,21 +76,27 @@ Windows 10/11、Google Chrome、Flutter SDKとDart SDK（Flutter付属）。`flu
 
 ## インストール
 1. このリポジトリをZIP取得または `git clone https://github.com/Ortias/saison-investment-dashboard.git` で取得。
+```
+C:\Users\<User>\develop\clone-test>git clone https://github.com/Ortias/saison-investment-dashboard.git
+```
+
 2. Flutterプロジェクトの**ルート**（`pubspec.yaml` がある場所）で `flutter pub get` を実行。
+```
+C:\Users\<User>\develop\clone-test>cd saison-investment-dashboard
+C:\Users\<User>\develop\clone-test\saison-investment-dashboard>flutter pub get
+```
+
 3. `server.dart`、`lib/main.dart`、`web/`、`pubspec.yaml` が揃っていることを確認。
-4. `start.bat` を実行。通常はChromeで `http://localhost:8080` が開きます。
+4. `start.bat` をダブルクリックで実行。通常はChromeで `http://localhost:8080` が開きます。コマンドプロンプトも3画面開きます。
 5. 初回はCSV更新（自動）、記録開始日・初期保有口数の設定を行ってください。開始日より前の取引は登録できません。
 
 > `web/` はFlutterプロジェクトのWeb用ディレクトリです。**プロジェクト全体を `web/` にコピーしないでください。** 既存の `web/index.html`、アイコン等をそのまま使い、`lib/`、`server.dart`、`pubspec.yaml` はプロジェクト直下の適切な場所に置きます。
 
-## 起動・終了
-`start.bat` は同じ場所の `saison_launcher.ps1` を呼び出します。終了はアプリ内の「アプリを終了」を使用してください。異常終了時は起動したコンソールを閉じ、残存プロセスを確認してください。
-
-## 📌 初回の保有口数設定について（重要）
+### 📌 初回の保有口数設定について（重要）
 
 アプリをダウンロードして初めて利用する際は、**すべての保有銘柄・口座区分について、同じ基準日時点の保有口数を登録することをおすすめします。**
 
-### なぜ同じ日にそろえるの？
+#### なぜ同じ日にそろえるの？
 
 本アプリの「資産推移B（実際の記録）」は、記録開始基準日時点の保有口数を出発点として、その後の購入・売却履歴を反映して計算します。
 
@@ -106,6 +112,9 @@ Windows 10/11、Google Chrome、Flutter SDKとDart SDK（Flutter付属）。`flu
 **注意：** 現在の保有口数ではなく、選択した記録開始基準日時点の保有口数を入力してください。過去の購入分を二重計上しないためです。
 
 なお、保有していない銘柄・口座区分は0口のままで問題ありません。
+## 起動・終了
+`start.bat` は同じ場所の `saison_launcher.ps1` を呼び出します。終了はアプリ内の「アプリを終了」を使用してください。異常終了時は起動したコンソールを閉じ、残存プロセスを確認してください。
+
 
 ## ポート番号
 標準は画面 **8080**、ローカルAPI **8081** です。競合した場合は [PORT_CHANGE.md](PORT_CHANGE.md) を参照。ポート変更は画面・API・CORS/Origin設定をセットで行います。
