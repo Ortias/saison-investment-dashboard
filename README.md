@@ -93,14 +93,16 @@ Windows 10/11、Google Chrome、Flutter SDKとDart SDK（Flutter付属）。`flu
 資産情報はPC内の `saison_data.json` に保存されます。`saison_backups/` 等のバックアップも含め、GitHubへアップロードしないでください。バックアップは定期的に別ドライブへコピーし、復元時はアプリ停止後に作業してください。JSONを削除すると初期化されるため、削除前に必ず退避してください。
 
 ## スクリーンショット
-<img src="./screenshots/Dashboard_Screen_Capture01.png" alt="dashboard_sample" width="400">
+<p align="center">
+<img src="./screenshots/Dashboard_Screen_Capture01.png" alt="dashboard_sample" width="48%">
 
-<img src="./screenshots/Holding_Units_Settings_Screenshot.png" alt="holdings_sample" width="260" alight="left">
+<img src="./screenshots/Holding_Units_Settings_Screenshot.png" alt="holdings_sample" width="48%">
+</p>
 
-<img src="./screenshots/Transaction_Registration_Screenshot.png" alt="transaction_sample" width="260" alight="left">
-
-<img src="./screenshots/cmd.png" alt="cmd_sample" width="260" alight="left">
-
+<p align="center">
+<img src="./screenshots/Transaction_Registration_Screenshot.png" alt="transaction_sample"  width="48%" >
+<img src="./screenshots/cmd.png" alt="cmd_sample"  width="48%">
+</p>
 ## トラブルシューティング
 - 起動しない: `flutter doctor`、`flutter pub get`、ポート競合、コンソールのエラーを確認。
 - データが表示されない: Dart APIが起動しているか、CSV更新が成功したか確認。
